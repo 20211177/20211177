@@ -39,7 +39,14 @@
 
 <p align="left">
 <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,py,html,css,js,nodejs,mysql,git,github,vscode,linux,bash&perline=7" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,py,html,css,js,nodejs,mysql,git,github,vscode,visualstudio,linux,bash&perline=8" />
+<p align="left">
+  🗄️ SQL Server & SSMS |
+  🖥️ Windows Forms |
+  🔗 ADO.NET |
+  🧱 Arquitectura Multicapa |
+  🧩 Repository Pattern
+</p>
 </a>
 </p>
 
@@ -50,7 +57,12 @@
 - 📊 Implementación de Data Warehouse  
 - 🗃️ Procedimientos almacenados y optimización en SQL Server  
 - 🌐 Desarrollo Web estructurado  
-- ⚡ Buenas prácticas en arquitectura de software  
+- ⚡ Buenas prácticas en arquitectura de software
+- 🧱 Arquitectura multicapa en aplicaciones .NET
+- 🧩 Patrones de diseño como Repository
+- 🖥️ Desarrollo de aplicaciones de escritorio con Windows Forms
+- 🔐 Autenticación, roles y control de acceso
+- 🔄 Integración de C# con SQL Server mediante ADO.NET 
 
 <br>
 
@@ -62,6 +74,26 @@
 🔹 Modelado y normalización de bases de datos  
 🔹 Formularios HTML con validaciones Regex  
 🔹 Consumo de APIs con JavaScript  
+🔹 Agenda Electrónica en C# con Windows Forms, SQL Server y Arquitectura Multicapa  
+🔹 Sistema de Control de Autobuses con C#, Windows Forms y SQL Server  
+🔹 Implementación de Repository Pattern y Arquitectura Multicapa  
+🔹 CRUD mediante Procedimientos Almacenados en SQL Server  
+🔹 Sistema de autenticación con roles de Administrador y Usuario  
+🔹 Validación de disponibilidad de choferes, autobuses y rutas
+
+<br>
+
+<h2>🏗️ Arquitectura y desarrollo backend</h2>
+
+- Arquitectura Multicapa: Presentación, Negocio, Datos y Entidades
+- Separación de responsabilidades entre capas
+- Repository Pattern para acceso a datos
+- ADO.NET para conexión entre C# y SQL Server
+- Procedimientos almacenados para operaciones CRUD
+- Validaciones en la capa de negocio
+- Autenticación y autorización basada en roles
+- Relaciones entre entidades y reglas de disponibilidad
+- Eliminación lógica mediante estados
 
 <br>
 
